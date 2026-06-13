@@ -1,0 +1,20 @@
+{
+  "name": "amr-portfolio",
+  "version": "1.0.0",
+  "description": "Amr El Rashidy - Frontend Developer Portfolio",
+  "main": "index.html",
+  "scripts": {
+    "dev": "http-server -c-1 -o",
+    "start": "http-server -c-1"
+  },
+  "keywords": [
+    "portfolio",
+    "frontend",
+    "developer"
+  ],
+  "author": "Amr El Rashidy",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta property="og:title" content="Amr Rashidy | Frontend Developer" />
+  <meta property="og:description"
+    content="Frontend Developer specializing in React.js, Next.js, and modern web applications." />
+  <meta property="og:image" content="https://portifolio-g2gh.vercel.app/images/portfolio-preview.jpeg" />
+  <meta property="og:url" content="https://portifolio-g2gh.vercel.app/" />
+  <meta property="og:type" content="website" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Amr Rashidy | Frontend Developer" />
+  <meta name="twitter:description"
+    content="Frontend Developer specializing in React.js, Next.js, and modern web applications." />
+  <meta name="twitter:image" content="https://portifolio-g2gh.vercel.app/images/portfolio-preview.jpeg" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amr Rashidy – Frontend Developer</title>
+  <meta name="description"
+    content="Frontend Developer specializing in modern, responsive UI experiences using HTML, CSS, JavaScript, React, and more." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap"
+    rel="stylesheet" />
+
+  <link rel="icon" type="image/jpeg" href="./images/portfolio-preview.jpeg?v=2" />
+  <link rel="apple-touch-icon" href="./images/portfolio-preview.jpeg?v=2" />
+  <link rel="stylesheet" href="./css/all.min.css" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#about" class="nav-brand" aria-label="Home">
+        <img src="./images/1764322605779.png" alt="Amr Rashidy" class="nav-avatar" />
+        <div class="nav-brand-text">
+          <span class="nav-name">Amr Rashidy</span>
+          <span class="nav-title">Frontend Developer</span>
+        </div>
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false"
+        aria-controls="navMenu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <a class="nav-link" href="#about" id="nav-about">About</a>
+        <a class="nav-link" href="#skills" id="nav-skills">Skills</a>
+        <a class="nav-link" href="#projects" id="nav-projects">Projects</a>
+        <a class="nav-link" href="#contact" id="nav-contact">Contact</a>
+        <div class="nav-actions">
+          <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark/light mode">
+            <i class="fas fa-moon"></i>
+          </button>
+          <a class="nav-social github" href="https://github.com/amr-mohamed665" target="_blank"
+            rel="noopener noreferrer" aria-label="GitHub">
+            <i class="fab fa-github"></i> GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-glow hero-glow--left" aria-hidden="true"></div>
+    <div class="hero-glow hero-glow--right" aria-hidden="true"></div>
+
+    <div class="hero-container">
+      <div class="hero-content">
+
+        <h1 class="hero-heading">
+          FrontEnd DEVELOPER
+        </h1>
+        <p class="hero-subtext">
+          Expert Frontend Developer dedicated to building high-performance,
+          accessible, and visually stunning web applications. Specialized in
+          crafting seamless user interfaces using React, TypeScript, and
+          Next.js with a focus on clean architecture and exceptional user
+          experience.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary" id="viewProjectsBtn">
+            <i class="fas fa-rocket"></i> View Projects
+          </a>
+          <a href="#contact" class="btn btn-ghost" id="contactMeBtn">
+            <i class="fas fa-paper-plane"></i> Contact Me
+          </a>
+        </div>
+
+      </div>
+
+      <div class="hero-visual">
+        <div class="profile-ring" aria-hidden="true">
+          <svg class="ring-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="100" cy="100" r="90" fill="none" stroke="url(#ringGrad)" stroke-width="2"
+              stroke-dasharray="8 4" />
+            <defs>
+              <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#00f2ff" />
+                <stop offset="100%" stop-color="#ff00ff" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="profile-frame">
+          <img src="./images/1764322605779.png" alt="Amr Rashidy – Frontend Developer" class="profile-img" />
+        </div>
+        <div class="float-badge float-badge--react" aria-hidden="true">
+          <i class="fab fa-react"></i> React
+        </div>
+        <div class="float-badge float-badge--js" aria-hidden="true">
+          <i class="fab fa-js-square"></i> JS
+        </div>
+        <div class="float-badge float-badge--ts" aria-hidden="true">
+          <span class="ts-icon">TS</span> TypeScript
+        </div>
+        <div class="float-badge float-badge--next" aria-hidden="true">
+          <i class="fas fa-n"></i> Next.js
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator" aria-hidden="true">
+      <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+      <span class="scroll-text">SCROLL DOWN</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Who I am</span>
+        <h2 class="section-title">
+          About Me
+        </h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-content">
+          <p class="about-lead">
+            I’m a <strong>Frontend Developer</strong> specializing in
+            <strong>React</strong> and <strong>Next.js</strong>, focused on
+            building scalable, high-performance web applications with clean
+            architecture and exceptional user experience.
+          </p>
+          <p class="about-body">
+            I have strong experience working with
+            <strong>JavaScript, React, Next.js, and Tailwind CSS</strong>, and
+            I’m comfortable building dynamic, responsive interfaces and
+            managing application state in real-world projects. I pay close
+            attention to code quality, reusability, and performance
+            optimization.
+          </p>
+          <p class="about-body">
+            I’ve built multiple projects that simulate real production
+            environments, which strengthened my ability to solve complex
+            problems, structure applications effectively, and deliver
+            reliable, user-focused solutions.
+          </p>
+          <p class="about-body">
+            I’m driven by continuous improvement and stay up to date with
+            modern frontend tools and best practices. My goal is to contribute
+            to impactful products, collaborate within strong teams, and grow
+            into a highly skilled frontend engineer.
+          </p>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I know</span>
+        <h2 class="section-title">
+          My Skills
+        </h2>
+      </div>
+      <div id="skillsContainer" class="skills-container" aria-label="Skills categories"></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I've built</span>
+        <h2 class="section-title">
+          My Projects
+        </h2>
+      </div>
+      <div id="projectsCarousel"></div>
+      <div id="projectsGrid" class="projects-grid" role="list"></div>
+    </div>
+  </section>
+
+  <!-- SKILLS MARQUEE -->
+  <div class="skills-marquee-shell fade-up">
+    <div class="skills-marquee-stack" id="skillsStack"></div>
+  </div>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Let's talk</span>
+        <h2 class="section-title">
+          Get In Touch
+        </h2>
+        <p class="section-subtitle" style="max-width: 500px; margin: 0 auto;">
+          Have a project in mind or just want to say hi? I'd love to hear
+          from you. Fill in the form below to get in touch.
+        </p>
+      </div>
+
+      <form id="contactForm" class="contact-form" action="https://formspree.io/f/xjkqjvpe" method="POST" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input id="email" name="email" type="email" placeholder="your@email.com" required autocomplete="email" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone (optional)</label>
+          <input id="phone" name="phone" type="tel" placeholder="phone" autocomplete="tel" />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..."
+            required></textarea>
+        </div>
+        <div style="text-align: center;">
+          <button id="sendBtn" type="submit" class="btn btn-primary"
+            style="width: auto; max-width: 200px; white-space: nowrap; padding: 0.75rem 1.75rem; display: inline-flex; align-items: center; justify-content: center;">
+            <i class="fas fa-paper-plane"></i>
+            <span id="sendBtnText">Send Message</span>
+          </button>
+        </div>
+      </form>
+    </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="./images/1764322605779.png" alt="Amr" class="footer-avatar" />
+        <span>Amr Rashidy</span>
+      </div>
+      <p class="footer-copy">
+        &copy; <span id="year"></span> Amr Rashidy. All
+        rights reserved.
+      </p>
+      <div class="footer-socials">
+        <a href="https://github.com/amr-mohamed665" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/index.js"></script>
+</body>
+
+</html>
